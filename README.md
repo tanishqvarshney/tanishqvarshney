@@ -28,7 +28,7 @@ methodology: Agile/Scrum · TDD · BDD · System Design · LLD
 
 ### Experience
 
-**Bidgely Technologies** — *Software Engineer* · `Nov 2024 – Feb 2026` · Bangalore
+**Bidgely Technologies** — *Software Engineer* · `Nov 2024 – June 2026` · Bangalore
 Owned backend services and data ingestion pipelines for **7+ global utility clients** — Nevada Energy, PSEG SMB, Rocky Mountain Power, OGE, SCG, NSP, OUC. Drove pilot onboarding, production reliability, and CI/CD release management across distributed event-driven systems.
 
 ```
